@@ -15,7 +15,7 @@ class _MapPickerScreenState extends State<MapPickerScreen> {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        title: Text('Choose Location'),
+        title: Text('Choose a Location'),
         actions: [
           IconButton(onPressed: (){
             Navigator.pop(context,pickedLocation);
