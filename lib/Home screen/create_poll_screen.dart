@@ -46,7 +46,7 @@ class _CreatePollScreenState extends State<CreatePollScreen> {
       builder: (_, pollProvider, child) {
         return Scaffold(
           appBar: AppBar(
-            title: const Text('Create Poll'),
+            title: const Text('Create a new Poll'),
             centerTitle: true,
           ),
           body: Padding(
